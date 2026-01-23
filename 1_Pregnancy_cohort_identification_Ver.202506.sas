@@ -30,7 +30,7 @@ Step 8 ................... Output Result into Excel
 libname data 'I:\1 DATA'; /*will need: TO and TE datasets*/
 libname sex 'I:\2 USER\00_SEX YOB OUTDATE'; /*to get the calibrated gender*/
 
-%let ROUTE=D:\i84064025\Desktop\try; /*Please assign the main folder pathway here*/
+%let ROUTE=D:\try; /*Please assign the main folder pathway here*/
 
 /*In the main folder, there should be 4 sub-folders:  01_in, 02_temp, 03_out, sas_macros
 if  not, this macro will generate them.
@@ -219,18 +219,7 @@ run;
 	final result: in.birth_7AB
 ******************************************************************************************************/ 
 %STEP2;
-/*
-				%
-AB			5.94
-DELIV		2.26
-ECT			6.56
-LB			65.79
-SA			17.94
-SB			 1.26
-TRO			0.25
-				100 (=1827321)
 
-*/
 /****************************************************************************************************** 
 																 Step 3 Assign Gestational Week
 
@@ -354,18 +343,6 @@ quit;
 proc freq data=out.pregnancy_cohort;
 	table  outcome;
 run;
-/*
- 2016-2022:
-OUTCOME        	%       	 
-AB             			5.54 
-DELIV 	 				1.45
-ECT 		 				4.85
-LB 						70.42
-SA						16.39
-SB						1.14 
-TRO 					0.20 
-					    	100
-*/
 
 /****************************************************************************************************** 
 			 													Step 8 Output Result into Excel
@@ -380,4 +357,5 @@ TRO 					0.20
 %Tabulate_Final; /*generate work.fetal_outcomes_table*/
 
 %OUTPUT_EXCEL;
+
 
