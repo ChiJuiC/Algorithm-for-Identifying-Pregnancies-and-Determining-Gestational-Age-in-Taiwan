@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_codebook_icd_classification",
+  "source_file": "CODEBOOK_20241223.sas",
+  "source_blob_sha": "897a73b09c32ef620d7a4f6d6525278510daaae9",
+  "source_commit": "0880457173421256a0d22de1dfbab196fd37079f",
+  "notes": "Verbatim CODEBOOK_20241223.sas (ICD-9/ICD-10/ICD-PCS code lists) plus the diagnosis-classification array loop from sas_macros/STEP1.sas (%INPATIENT/%OUTPATIENT body, lines 58-101), reproduced verbatim. Ten mock diagnosis records use real codes drawn from the codebook's own ICD_LB/ICD_ECT/ICD_SB/ICD_1st_TRIMESTER/ICD_PRETERM/etc. lists plus one non-matching code (J45), and the outcome flags come out exactly as the codebook's own lists dictate."
+}

@@ -1,0 +1,14 @@
+                          Diagnosis codes classified against the repo's own CODEBOOK ICD lists
+
+   ID  ICD9CM_1  outcome_LB  outcome_ECT  outcome_AB  outcome_SA  outcome_TRO  outcome_SB  outcome_DELIV  outcome_term  outcome_first_trim  outcome_preterm
+P0001  Z370               1            .           .           .            .           .              .             .                   .                .
+P0002  O00                .            1           .           .            .           .              .             .                   .                .
+P0003  Z371               .            .           .           .            .           1              .             .                   .                .
+P0004  O368310            .            .           .           .            .           .              .             .                   1                .
+P0005  O6023X4            .            .           .           .            .           .              1             1                   .                1
+P0006  Z332               .            .           1           .            .           .              .             .                   .                .
+P0007  O03                .            .           .           1            .           .              .             .                   .                .
+P0008  O01                .            .           .           .            1           .              .             .                   .                .
+P0009  J45                .            .           .           .            .           .              .             .                   .                .
+P0010  Z3401              .            .           .           .            .           .              .             .                   1                .
+

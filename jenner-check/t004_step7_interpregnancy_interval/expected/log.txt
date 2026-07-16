@@ -1,0 +1,80 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library IN assigned path=/tmp/work/r_1b1611aa95d6483d8eeb33783239bbf3/work/a96c3a13-52d9-429b-99d7-9c8cd8721095.
+NOTE: DATA in.validGA
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote in.validGA (4 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library OUT assigned path=/tmp/work/r_1b1611aa95d6483d8eeb33783239bbf3/work/a96c3a13-52d9-429b-99d7-9c8cd8721095.
+NOTE: PROC SORT data=in.validGA
+
+NOTE: Read 4 rows from in.validGA.
+NOTE: Wrote in.validGA (4 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA out2
+
+
+NOTE: Read 4 rows from in.validGA.
+NOTE: Wrote out2 (4 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA out3
+
+
+NOTE: Read 4 rows from out2.
+NOTE: Wrote out3 (4 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table out4 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table out4_1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA out5
+
+
+NOTE: Read 4 rows from out4_1.
+NOTE: Wrote out5 (3 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=out5
+
+NOTE: Read 3 rows from out5.
+NOTE: Wrote out5 (3 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA out6
+
+
+NOTE: Read 3 rows from out5.
+NOTE: Wrote out6 (3 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA out.pregnancy_cohort
+
+
+NOTE: Read 3 rows from out6.
+NOTE: Wrote out.pregnancy_cohort (3 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=out.pregnancy_cohort
+
+NOTE: Read 3 rows from out.pregnancy_cohort.
+NOTE: Wrote out.pregnancy_cohort (3 rows, 13 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=out.pregnancy_cohort
+
+NOTE: PROC PRINT completed: 3 observations printed, 13 variables

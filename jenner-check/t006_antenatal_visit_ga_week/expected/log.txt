@@ -1,0 +1,24 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library IN assigned path=/tmp/work/r_4510056767ac47119420fa81d0044b31/work/bfd94e23-97a4-4bfb-8458-55b3e879e9fd.
+NOTE: DATA in.antenatal
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote in.antenatal (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA in.antenatal
+
+
+NOTE: Read 4 rows from in.antenatal.
+NOTE: Wrote in.antenatal (4 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=in.antenatal
+
+NOTE: PROC PRINT completed: 4 observations printed, 7 variables
