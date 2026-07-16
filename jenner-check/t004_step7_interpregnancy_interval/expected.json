@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-16T12:55:00Z",
+  "_captured_run_id": "r_1b1611aa95d6483d8eeb33783239bbf3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote in.validGA (4 rows, 16 columns).",
+    "NOTE: Wrote out2 (4 rows, 17 columns).",
+    "NOTE: Wrote out5 (3 rows, 21 columns).",
+    "NOTE: Wrote out.pregnancy_cohort (3 rows, 13 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 13 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

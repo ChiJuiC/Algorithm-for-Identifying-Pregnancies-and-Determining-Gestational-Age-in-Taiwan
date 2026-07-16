@@ -1,0 +1,7 @@
+                   Final pregnancy cohort after interpregnancy-interval check (out.pregnancy_cohort)
+
+   ID  PREG_NO  FETUS  FETAL_NO         LMP         END  OUTCOME        BDOB  GA  DEL_NO  DELORDER     BIRTH_M  fetus_birth
+W0001        1      1         1  2018-11-18  2019-08-16  LB       2019-08-16  39  01      1         1090-08-01            1
+W0002        1      1         1  2021-04-25  2022-01-21  LB       2022-01-21  39  01      1         1110-01-01            1
+W0003        1      1         1  2019-11-06  2020-02-01  SA       2020-02-01  12                             .            .
+

@@ -1,0 +1,8 @@
+                           Antenatal visits mapped to nominal gestational week (in.antenatal)
+
+   ID  event_time  outcome_antenatal  ult  scan  ORDER_WK  Preg_start
+W0001  2022-03-01  6A                   1     .        10  2021-12-22
+W0002  2020-01-01  61                   .     1        20  2019-08-15
+W0003  2010-05-01  41                   .     .        10  2010-02-21
+W0004  2022-06-01  5A                   .     .         8  2022-04-07
+

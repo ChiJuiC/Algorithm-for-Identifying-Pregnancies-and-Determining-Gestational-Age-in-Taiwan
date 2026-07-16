@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_antenatal_visit_ga_week",
+  "source_file": "sas_macros/STEP1.sas",
+  "source_blob_sha": "a353d3aa2740c1f416a1a10565758b58029cd353",
+  "source_commit": "0880457173421256a0d22de1dfbab196fd37079f",
+  "notes": "Verbatim %ANTENATAL_VISIT macro (order-code-to-gestational-week lookup across four NHI billing-scheme date windows: pre-2001, 2001-2021, Jul-Dec 2021, 2022+). Mocked in.antenatal with one visit per regime, including an ultrasound code and a scan code, and every branch produced the ORDER_WK/ult/scan values the macro's own table dictates."
+}

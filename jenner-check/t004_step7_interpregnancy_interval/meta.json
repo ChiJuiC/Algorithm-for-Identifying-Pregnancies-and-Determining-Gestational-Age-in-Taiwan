@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_step7_interpregnancy_interval",
+  "source_file": "sas_macros/STEP7.sas",
+  "source_blob_sha": "b0bd91d2367f0b632e46c615f0296f5b1f6ab917",
+  "source_commit": "0880457173421256a0d22de1dfbab196fd37079f",
+  "notes": "Verbatim %STEP7 macro (interpregnancy-interval plausibility filter + gravidity renumbering). Mocked in.validGA with 4 records: one woman with two pregnancies 9 days apart (implausible, not BRD-confirmed -> dropped, 4->3 rows through the keep filter) and two women with isolated pregnancies (kept). Output out.pregnancy_cohort correctly drops the implausible record and renumbers PREG_NO."
+}
